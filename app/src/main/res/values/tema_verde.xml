@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TemaFormularioVerde"
+        parent="ThemeOverlay.Material3.Light">
+
+        <item name="colorPrimary">#2E7D5B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#E3EFE7</item>
+        <item name="colorOnPrimaryContainer">#1F3B2D</item>
+        <item name="colorControlActivated">#2E7D5B</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1F3B2D</item>
+        <item name="colorOnSurfaceVariant">#647067</item>
+        <item name="colorOutline">#A7BCAF</item>
+
+    </style>
+
+    <style name="CampoTarefaVerde"
+        parent="Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <item name="boxBackgroundColor">#FFFFFF</item>
+        <item name="boxStrokeColor">#2E7D5B</item>
+        <item name="hintTextColor">#2E7D5B</item>
+        <item name="android:textColorHint">#647067</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+
+    </style>
+
+</resources>

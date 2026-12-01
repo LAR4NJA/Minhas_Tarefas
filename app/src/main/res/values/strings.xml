@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Minhas Tarefas</string>
+    <string name="titulo_lista">Minhas tarefas</string>
+    <string name="resumo_inicial">Tarefas: 0 · Concluídas: 0</string>
+    <string name="lista_vazia">Nenhuma tarefa cadastrada.\nToque em Nova tarefa para começar.</string>
+    <string name="adicionar_tarefa">Nova tarefa</string>
+    <string name="titulo_cadastro">Nova tarefa</string>
+    <string name="dica_titulo">Título</string>
+    <string name="dica_descricao">Descrição (opcional)</string>
+    <string name="rotulo_concluida">Tarefa concluída</string>
+    <string name="salvar">Salvar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="erro_titulo">Informe o título da tarefa</string>
+    <string name="tarefa_salva">Tarefa salva!</string>
+    <string name="erro_salvar">Não foi possível salvar a tarefa</string>
+    <string name="resumo_tarefas">Tarefas: %1$d · Concluídas: %2$d</string>
+</resources>
